@@ -1047,5 +1047,15 @@
       <author>Latitudes Editorial</author>
     </item>
 
+    <item>
+      <g:id>blog_read-this-hang-that</g:id>
+      <title>Read this, hang that</title>
+      <link>https://latitudes-online.myshopify.com/blogs/art-news/read-this-hang-that</link>
+      <description>Discover the Latitudes team&apos;s favourite books of 2026, each paired with a contemporary African artwork to inspire your holiday reading and collecting.</description>
+      <g:type>blog_article</g:type>
+      <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+      <author>Latitudes Editorial</author>
+    </item>
+
   </channel>
 </rss>
